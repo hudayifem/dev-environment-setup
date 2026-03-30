@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Node modules
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
