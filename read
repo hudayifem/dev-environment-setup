@@ -1,0 +1,12 @@
+# Dev Environment Setup
+
+This repository contains lightweight documentation and sample code for setting up a full-stack development environment.
+
+## Includes
+- Installing Node.js
+- Installing JDK
+- Setting up PostgreSQL database
+- Running sample Node + Java code
+- Testing DB connection
+
+## Folder Structure
